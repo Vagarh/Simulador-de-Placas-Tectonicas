@@ -1,0 +1,3 @@
+## 2024-05-15 - Localized ARIA Labels in Spatial Interfaces
+**Learning:** In complex spatial interfaces like 3D map viewers, context isn't visually implied by surrounding text. Adding explicit, localized `aria-label` attributes to icon-only buttons is critical. Furthermore, screen readers can sometimes incorrectly interpret or announce SVG contents, so hiding decorative SVGs with `aria-hidden="true"` ensures a cleaner, more predictable audio experience.
+**Action:** Always provide localized `aria-label` attributes and hide inner `<svg>` elements with `aria-hidden="true"` for icon-only interactive elements.
