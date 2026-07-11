@@ -1,0 +1,3 @@
+## 2024-07-11 - Accessibility for Icon-Only Buttons in Spatial Interfaces
+**Learning:** In spatial 3D web interfaces (like this Cesium globe), UI overlays frequently use icon-only buttons to save screen space. However, screen readers read out the nested `<svg>` elements poorly if they lack proper labeling.
+**Action:** Always provide explicit, localized `aria-label` attributes on icon-only interactive elements and explicitly hide inner `<svg>` elements with `aria-hidden="true"` to ensure a cleaner screen reader experience. Focus states are also critical as users might rely entirely on keyboards.
