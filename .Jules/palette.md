@@ -1,0 +1,3 @@
+## 2026-07-12 - Accesibility for Icon-Only Buttons
+**Learning:** Found several icon-only buttons (reset, search, close) lacking ARIA labels, missing `aria-hidden` on SVG children, and missing focus indicators. Adding Spanish `aria-label` attributes and Tailwind `focus-visible` rings significantly improved screen reader and keyboard UX without breaking design. Also ensuring input fields without visible labels (like timeline slider and search input) use `aria-label` for a11y context.
+**Action:** Always provide explicitly localized (e.g. Spanish) `aria-label` attributes and hide decorative interior SVGs using `aria-hidden="true"` on icon-only interactive controls.
