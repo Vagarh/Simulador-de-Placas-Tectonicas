@@ -39,22 +39,22 @@ export default function Home() {
               {/* Top Right Controls & Search */}
               <div className="flex flex-col gap-2 pointer-events-auto items-end">
                 <div className="flex gap-2">
-                  <button id="btn-reset" className="hover-magnetic flex items-center justify-center w-10 h-10 bg-[var(--color-card)]/80 backdrop-blur-md rounded-lg border border-[var(--border-color)] text-[var(--color-foreground)] hover:bg-[var(--color-secondary)]/90 transition-colors shadow-lg" title="Vista inicial">
-                      <svg fill="currentColor" viewBox="0 0 24 24" className="w-5 h-5"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                  <button id="btn-reset" aria-label="Restablecer vista inicial" className="hover-magnetic flex items-center justify-center w-10 h-10 bg-[var(--color-card)]/80 backdrop-blur-md rounded-lg border border-[var(--border-color)] text-[var(--color-foreground)] hover:bg-[var(--color-secondary)]/90 transition-colors shadow-lg focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-[var(--color-primary)]" title="Vista inicial">
+                      <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" className="w-5 h-5"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
                   </button>
-                  <button id="btn-rotate" className="hover-magnetic flex items-center justify-center w-10 h-10 bg-[var(--color-card)]/80 backdrop-blur-md rounded-lg border border-[var(--border-color)] text-[var(--color-foreground)] hover:bg-[var(--color-secondary)]/90 transition-colors shadow-lg" title="Auto-rotar">
-                      <svg fill="currentColor" viewBox="0 0 24 24" className="w-5 h-5"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 15.03 20 13.57 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/></svg>
+                  <button id="btn-rotate" aria-label="Activar auto-rotación" className="hover-magnetic flex items-center justify-center w-10 h-10 bg-[var(--color-card)]/80 backdrop-blur-md rounded-lg border border-[var(--border-color)] text-[var(--color-foreground)] hover:bg-[var(--color-secondary)]/90 transition-colors shadow-lg focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-[var(--color-primary)]" title="Auto-rotar">
+                      <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" className="w-5 h-5"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 15.03 20 13.57 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/></svg>
                   </button>
-                  <button id="btn-layers" className="hover-magnetic flex items-center justify-center w-10 h-10 bg-[var(--color-card)]/80 backdrop-blur-md rounded-lg border border-[var(--border-color)] text-[var(--color-foreground)] hover:bg-[var(--color-secondary)]/90 transition-colors shadow-lg" title="Capas">
-                      <svg fill="currentColor" viewBox="0 0 24 24" className="w-5 h-5"><path d="M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z"/></svg>
+                  <button id="btn-layers" aria-label="Mostrar capas" className="hover-magnetic flex items-center justify-center w-10 h-10 bg-[var(--color-card)]/80 backdrop-blur-md rounded-lg border border-[var(--border-color)] text-[var(--color-foreground)] hover:bg-[var(--color-secondary)]/90 transition-colors shadow-lg focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-[var(--color-primary)]" title="Capas">
+                      <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" className="w-5 h-5"><path d="M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z"/></svg>
                   </button>
                 </div>
                 
                 <div id="searchPanel" className="bg-[var(--color-card)]/80 backdrop-blur-md rounded-lg border border-[var(--border-color)] shadow-xl p-2 flex flex-col w-64 max-h-[300px]">
                   <div className="flex items-center gap-2 bg-[var(--color-background)] rounded border border-[var(--border-color)] p-1">
                       <input type="text" id="searchInput" placeholder="Buscar ciudad..." className="bg-transparent border-none outline-none text-xs text-[var(--color-foreground)] w-full px-2" />
-                      <button id="btn-search" className="p-1.5 bg-[var(--color-primary)] text-white rounded hover:bg-[var(--color-primary)]/80 transition-colors">
-                          <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 fill-current"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                      <button id="btn-search" aria-label="Buscar ciudad" className="p-1.5 bg-[var(--color-primary)] text-white rounded hover:bg-[var(--color-primary)]/80 transition-colors focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-[var(--color-primary)]">
+                          <svg aria-hidden="true" viewBox="0 0 24 24" className="w-3.5 h-3.5 fill-current"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
                       </button>
                   </div>
                   <div className="flex-1 overflow-y-auto mt-2 text-xs flex flex-col gap-1" id="searchResults"></div>
@@ -66,7 +66,7 @@ export default function Home() {
           <div className="pointer-events-auto absolute left-4 top-24 bottom-[100px] w-64 bg-[var(--color-card)]/80 backdrop-blur-md border border-[var(--border-color)] rounded-xl shadow-2xl flex flex-col transition-all duration-300" id="layersPanel">
               <div className="flex items-center justify-between p-3 border-b border-[var(--border-color)]">
                   <h3 className="text-xs uppercase font-bold text-[var(--color-muted-foreground)] tracking-wider">Dashboard de Capas</h3>
-                  <button id="closeLayers" className="text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] transition-colors"><svg viewBox="0 0 24 24" className="w-4 h-4 fill-current"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
+                  <button id="closeLayers" aria-label="Cerrar panel de capas" className="text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] transition-colors rounded focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-[var(--color-primary)]"><svg aria-hidden="true" viewBox="0 0 24 24" className="w-4 h-4 fill-current"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
               </div>
               <div className="flex-1 overflow-y-auto p-3 flex flex-col gap-3">
                   {[
@@ -97,7 +97,7 @@ export default function Home() {
           <div className="pointer-events-auto absolute right-4 top-[170px] bottom-[100px] w-72 bg-[var(--color-card)]/80 backdrop-blur-md border border-[var(--border-color)] rounded-xl shadow-2xl flex flex-col transition-all duration-300 transform opacity-100 translates-x-0" id="infoPanel">
               <div className="flex items-center justify-between p-3 border-b border-[var(--border-color)]">
                   <h3 id="infoTitle" className="text-xs uppercase font-bold text-[var(--color-primary)] tracking-wider">Presente</h3>
-                  <button id="closeInfo" className="text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] transition-colors"><svg viewBox="0 0 24 24" className="w-4 h-4 fill-current"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
+                  <button id="closeInfo" aria-label="Cerrar panel de información" className="text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] transition-colors rounded focus-visible:ring-2 focus-visible:outline-none focus-visible:ring-[var(--color-primary)]"><svg aria-hidden="true" viewBox="0 0 24 24" className="w-4 h-4 fill-current"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
               </div>
               <div className="flex-1 overflow-y-auto p-4 flex flex-col gap-4">
                   <p id="infoDesc" className="text-xs text-[var(--color-foreground)] leading-relaxed pb-4 border-b border-[var(--border-color)]">Configuración actual de los continentes.</p>
@@ -142,9 +142,9 @@ export default function Home() {
           {/* Bottom Timeline Analytics Panel */}
           <div className="pointer-events-auto absolute bottom-4 left-4 right-4 bg-[var(--color-card)]/85 backdrop-blur-xl border border-[var(--border-color)] rounded-xl shadow-2xl p-4 flex items-center gap-6">
               
-              <button id="btn-play-timeline" className="hover-magnetic flex-shrink-0 w-12 h-12 bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/80 text-white rounded-full flex items-center justify-center shadow-lg transition-colors outline-none cursor-pointer border-[3px] border-[var(--color-primary)]/30 backdrop-blur">
-                  <svg id="icon-play" viewBox="0 0 24 24" className="w-5 h-5 fill-current ml-1"><path d="M8 5v14l11-7z"/></svg>
-                  <svg id="icon-pause" viewBox="0 0 24 24" className="w-5 h-5 fill-current hidden"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+              <button id="btn-play-timeline" aria-label="Reproducir o pausar línea de tiempo" className="hover-magnetic flex-shrink-0 w-12 h-12 bg-[var(--color-primary)] hover:bg-[var(--color-primary)]/80 text-white rounded-full flex items-center justify-center shadow-lg transition-colors cursor-pointer border-[3px] border-[var(--color-primary)]/30 backdrop-blur focus-visible:ring-4 focus-visible:outline-none focus-visible:ring-[var(--color-primary)]/50">
+                  <svg aria-hidden="true" id="icon-play" viewBox="0 0 24 24" className="w-5 h-5 fill-current ml-1"><path d="M8 5v14l11-7z"/></svg>
+                  <svg aria-hidden="true" id="icon-pause" viewBox="0 0 24 24" className="w-5 h-5 fill-current hidden"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
               </button>
               
               <div className="flex-1 flex flex-col relative w-full h-full pt-1">
