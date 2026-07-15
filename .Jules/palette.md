@@ -1,0 +1,3 @@
+## 2026-07-15 - Spatial UI Button Accessibility
+**Learning:** In spatial and map-based interfaces with multiple overlay control panels, icon-only utility buttons (like reset, rotate, layers) can easily become inaccessible if they only rely on hover-magnetic behaviors without explicit focus-visible states and clear screen-reader labels. Relying solely on 'title' attributes is insufficient for many assistive technologies.
+**Action:** When adding or auditing icon-only interaction buttons inside spatial app overlays, always implement standard Tailwind focus utilities (e.g., `focus-visible:ring-2 focus-visible:outline-none`), add explicit localized `aria-label` attributes, and explicitly hide inner SVGs using `aria-hidden="true"`.
