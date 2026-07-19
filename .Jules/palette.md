@@ -1,0 +1,3 @@
+## 2024-03-24 - Accessibility for Icon-only Buttons in Spatial Interfaces
+**Learning:** In highly visual, spatial interfaces (like the 3D globe viewer), it is common to rely on minimalist, icon-only buttons to save screen real estate and reduce clutter. However, without explicit ARIA attributes, these buttons become inaccessible to screen readers, and without clear focus indicators, keyboard navigation is difficult.
+**Action:** Always provide explicit, localized `aria-label` attributes on icon-only interactive elements, explicitly hide inner `<svg>` elements with `aria-hidden="true"`, and use `focus-visible` utility classes (e.g., `focus-visible:ring-2 focus-visible:outline-none`) to ensure a clear keyboard navigation experience.
