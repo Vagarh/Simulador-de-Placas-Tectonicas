@@ -1,0 +1,3 @@
+## 2023-10-27 - Accessible spatial interface controls
+**Learning:** Icon-only buttons used for manipulating spatial data overlays (like layer panels, timeline controls, map rotation) are completely invisible to screen readers without ARIA labels, and default browser focus states often blend into complex map backgrounds. Native SVGs inside these buttons get double-announced or broken-announced by screen readers if not hidden.
+**Action:** Always provide explicit, localized `aria-label` attributes on icon-only interactive elements, explicitly hide inner `<svg>` elements with `aria-hidden="true"`, and use `focus-visible` utility classes (e.g., `focus-visible:ring-2 focus-visible:outline-none`) to ensure a clear keyboard navigation experience in spatial interfaces.
